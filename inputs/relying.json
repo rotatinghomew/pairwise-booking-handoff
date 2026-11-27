@@ -1,0 +1,38 @@
+{
+  "old": {
+    "operator": "park",
+    "client": "park-original",
+    "sector": "shared-park",
+    "callback": "https://park.invalid/return",
+    "revision": 1
+  },
+  "red": {
+    "operator": "red",
+    "client": "red-booking",
+    "sector": "red-only",
+    "callback": "https://red.invalid/return",
+    "revision": 3
+  },
+  "red-mobile": {
+    "operator": "red",
+    "client": "red-mobile",
+    "sector": "red-only",
+    "callback": "https://red.invalid/mobile",
+    "revision": 3
+  },
+  "blue": {
+    "operator": "blue",
+    "client": "blue-booking",
+    "sector": "blue-only",
+    "callback": "https://blue.invalid/return",
+    "revision": 1
+  },
+  "red-disabled": {
+    "operator": "red",
+    "client": "red-booking",
+    "sector": "red-only",
+    "callback": "https://red.invalid/return",
+    "revision": 4,
+    "disabled": true
+  }
+}

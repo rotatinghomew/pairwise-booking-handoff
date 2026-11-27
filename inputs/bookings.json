@@ -1,0 +1,29 @@
+{
+  "before": {
+    "booking": "b-245",
+    "owner": "person-126",
+    "operator": "red",
+    "resource": "microscope-r2",
+    "time": "2026-12-10T09:30:00Z",
+    "revision": 8,
+    "updated_at": 0
+  },
+  "edit": {
+    "booking": "b-245",
+    "owner": "person-126",
+    "operator": "red",
+    "resource": "microscope-r2",
+    "time": "2026-12-10T10:30:00Z",
+    "revision": 9,
+    "updated_at": 18
+  },
+  "parallel": {
+    "booking": "b-989",
+    "owner": "person-126",
+    "operator": "blue",
+    "resource": "microscope-b4",
+    "time": "2026-12-11T10:30:00Z",
+    "revision": 8,
+    "updated_at": 1
+  }
+}

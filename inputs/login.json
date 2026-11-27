@@ -1,0 +1,41 @@
+{
+  "owner-old": {
+    "issuer": "https://login.park.invalid",
+    "subject": "person-126",
+    "display": "顾客甲",
+    "client": "park-original",
+    "verification": "verified",
+    "at": 4
+  },
+  "owner-red": {
+    "issuer": "https://login.park.invalid",
+    "subject": "person-126",
+    "display": "顾客甲",
+    "client": "red-booking",
+    "verification": "verified",
+    "at": 12
+  },
+  "other-red": {
+    "issuer": "https://login.park.invalid",
+    "subject": "person-305",
+    "display": "顾客甲",
+    "client": "red-booking",
+    "verification": "verified",
+    "at": 13
+  },
+  "owner-blue": {
+    "issuer": "https://login.park.invalid",
+    "subject": "person-126",
+    "display": "顾客甲",
+    "client": "blue-booking",
+    "verification": "verified",
+    "at": 15
+  },
+  "local-issuer": {
+    "issuer": "https://login.park.invalid",
+    "subject_namespace": "park",
+    "id_token_signing_alg": "RS256",
+    "code_lifetime_s": 45,
+    "id_token_lifetime_s": 90
+  }
+}
