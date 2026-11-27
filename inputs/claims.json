@@ -5,7 +5,9 @@
     "booking": "b-245",
     "revision_seen": 8,
     "recipient": "red",
-    "subject": "person-126"
+    "subject": "person-126",
+    "client": "red-booking",
+    "relying_revision": 3
   },
   "refreshed": {
     "claim": "m-119",
@@ -13,7 +15,9 @@
     "booking": "b-245",
     "revision_seen": 9,
     "recipient": "red",
-    "subject": "person-126"
+    "subject": "person-126",
+    "client": "red-booking",
+    "relying_revision": 5
   },
   "blue": {
     "claim": "m-210",
@@ -21,6 +25,8 @@
     "booking": "b-989",
     "revision_seen": 8,
     "recipient": "blue",
-    "subject": "person-126"
+    "subject": "person-126",
+    "client": "blue-booking",
+    "relying_revision": 1
   }
 }

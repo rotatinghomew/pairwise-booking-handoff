@@ -37,5 +37,13 @@
     "id_token_signing_alg": "RS256",
     "code_lifetime_s": 45,
     "id_token_lifetime_s": 90
+  },
+  "owner-red-restored": {
+    "issuer": "https://login.park.invalid",
+    "subject": "person-126",
+    "display": "顾客甲",
+    "client": "red-booking",
+    "verification": "verified",
+    "at": 24
   }
 }

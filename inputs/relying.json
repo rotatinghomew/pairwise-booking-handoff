@@ -33,6 +33,15 @@
     "sector": "red-only",
     "callback": "https://red.invalid/return",
     "revision": 4,
-    "disabled": true
+    "disabled": true,
+    "at": 19
+  },
+  "red-restored": {
+    "operator": "red",
+    "client": "red-booking",
+    "sector": "red-only",
+    "callback": "https://red.invalid/new-return",
+    "revision": 5,
+    "at": 22
   }
 }
